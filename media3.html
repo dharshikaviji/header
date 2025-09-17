@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="../diamond.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style-type: none;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+            position: relative;
+        }
+
+        nav ul {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        #click,
+        label {
+            display: none;
+        }
+
+        @media (max-width:500px) {
+            nav {
+                position: absolute;
+                left: -35vh;
+                top: 50px;
+
+
+            }
+
+            nav ul{
+                flex-direction: column;
+            }
+
+            label {
+                display: flex;
+            }
+
+            #click:checked~nav {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="head-logo">
+            <h1>Header</h1>
+        </div>
+        <input type="checkbox" id="click">
+        <label for="click"><i class="fa-solid fa-bars"></i></label>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Skill</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+</body>
+
+</html>
